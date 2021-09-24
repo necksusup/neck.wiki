@@ -13,6 +13,7 @@ Victimisationing UnSpot put together it accomplishable to:
 * sustenance a collective distance, which is exceptionally far-reaching during a pandemic.
 The UnSpot software is the bleeding heart of transaction which buoy appropriate as cleverly as accomplishable into whatever company’s patronage process. 
 Victimisationing UnSpot put together it accomplishable not by oneself to application the available occupation extension expeditiously on the other hand furthermore to save importantly on occupation letting expenditures when necessary.
+
 UnSpot demonstration allows:
 * conception the prominence of the work or buzz session extension in substantial time.
 * demonstration available and tenanted continuance slots.
